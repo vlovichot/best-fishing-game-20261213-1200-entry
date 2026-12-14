@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #10131f; font-family: Georgia, 'Times New Roman', serif; }
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); margin: 0 auto; }
+#lake { display: block; width: 100%; height: auto; border-radius: 0 0 10px 10px; }
+#hud { position: absolute; top: 10px; left: 12px; right: 12px; display: flex; gap: 8px; align-items: center; }
+.chip { background: rgba(16, 19, 35, .72); color: #ffe9c4; padding: 6px 12px; border-radius: 999px; font-size: 17px; border: 1px solid rgba(255, 214, 150, .35); }
+.spacer { flex: 1; }
+#hud button { background: rgba(58, 38, 24, .88); color: #ffe9c4; border: 1px solid rgba(255, 214, 150, .5); border-radius: 999px; padding: 7px 14px; font: inherit; font-size: 16px; cursor: pointer; }
+#hud button:hover { background: rgba(94, 60, 32, .95); }
+#hint { color: #cdbfa5; text-align: center; padding: 8px 12px 12px; font-size: 15px; }
+#toast { position: absolute; left: 50%; top: 64px; transform: translateX(-50%); background: rgba(16, 19, 35, .85); color: #ffe9c4; padding: 8px 18px; border-radius: 999px; font-size: 18px; border: 1px solid rgba(255, 214, 150, .4); }
+#panel { position: absolute; right: 18px; top: 58px; width: 400px; max-height: 78%; overflow: auto; background: rgba(24, 20, 30, .96); color: #f3e6cf; border: 1px solid rgba(255, 214, 150, .45); border-radius: 14px; padding: 14px 18px; box-shadow: 0 18px 50px rgba(0,0,0,.55); }
+#panel header { display: flex; justify-content: space-between; align-items: center; }
+#panel h2 { margin: 2px 0 10px; font-size: 24px; color: #ffd98f; }
+#panel-close { background: none; border: none; color: #ffe9c4; font-size: 20px; cursor: pointer; }
+#panel table { width: 100%; border-collapse: collapse; font-size: 16px; }
+#panel td, #panel th { padding: 5px 4px; border-bottom: 1px solid rgba(255, 214, 150, .16); text-align: left; }
+#panel .num { text-align: right; }
+#panel .total { font-size: 19px; color: #ffd98f; margin-top: 10px; }
+.shop-item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid rgba(255, 214, 150, .16); }
+.shop-item b { color: #ffd98f; }
+.shop-item small { display: block; color: #cdbfa5; }
+.shop-item button { background: #7a4b21; color: #ffe9c4; border: 1px solid #d9a45b; border-radius: 8px; padding: 7px 12px; font: inherit; cursor: pointer; white-space: nowrap; }
+.shop-item button:disabled { opacity: .45; cursor: default; }
+.muted { color: #a99a7f; }

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dusk Catch — a lantern-pier fishing game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="lake" width="1280" height="720"></canvas>
+  <div id="hud">
+    <div class="chip" id="hud-day">Day 1 · 2:30</div>
+    <div class="chip" id="hud-coins">🪙 0</div>
+    <div class="chip" id="hud-caught">🎣 0 caught</div>
+    <div class="chip" id="hud-goal">Goal 60🪙</div>
+    <div class="spacer"></div>
+    <button id="btn-log" type="button">📖 Catch log</button>
+    <button id="btn-shop" type="button">🏮 Pier shop</button>
+    <button id="btn-sound" type="button">🔊</button>
+  </div>
+  <div id="toast" hidden></div>
+  <section id="panel" hidden>
+    <header><h2 id="panel-title">Catch log</h2><button id="panel-close" type="button">✕</button></header>
+    <div id="panel-body"></div>
+  </section>
+  <footer id="hint">Hold <b>Space</b> or mouse to charge the cast, release to throw · press again when <b>!</b> appears · hold &amp; release to keep the tension needle in the green</footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
