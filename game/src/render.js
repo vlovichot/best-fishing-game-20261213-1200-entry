@@ -117,6 +117,13 @@ function drawWater(ctx, g) {
     ctx.fillStyle = `rgba(255,${190 - i},110,${0.5 - i * 0.006})`;
     ctx.fillRect(x - 14 - i * 0.4, y, 28 + i * 0.8, 2.4);
   }
+  // moonrise glint on the left water, balancing the sun path
+  for (let i = 0; i < 26; i++) {
+    const y = WATER_Y + 14 + i * 8.6;
+    const x = 210 + Math.sin(i * 9.7 + g.time * 1.1) * (18 + i * 1.4);
+    ctx.fillStyle = `rgba(205,220,255,${0.34 - i * 0.01})`;
+    ctx.fillRect(x - 10 - i * 0.5, y, 20 + i, 2);
+  }
   // gentle wave lines
   ctx.strokeStyle = 'rgba(255,220,180,.16)';
   ctx.lineWidth = 1.6;
